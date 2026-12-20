@@ -1,3 +1,5 @@
+> **Portfolio fork** · This branch adds custom project columns, automatic reassignment on lead changes and cross-project Kanban to Plane CE v1.5.2. See the [portfolio guide](PORTFOLIO.md) for usage, upgrade notes and tests.
+
 <br /><br />
 
 <p align="center">

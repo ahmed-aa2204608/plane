@@ -7,6 +7,8 @@
     }
   },
   "sidebar": {
+    "portfolio": "პორტფელი",
+    "portfolio_board": "პორტფელის დაფა",
     "more": "მეტი",
     "hide": "დამალვა",
     "stickies": "Stickies",

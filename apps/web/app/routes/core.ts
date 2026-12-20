@@ -77,6 +77,9 @@ export const coreRoutes: RouteConfigEntry[] = [
           route(":workspaceSlug/browse/:workItem", "./(all)/[workspaceSlug]/(projects)/browse/[workItem]/page.tsx"),
         ]),
 
+        // Portfolio
+        route(":workspaceSlug/portfolio/board?", "./(all)/[workspaceSlug]/(projects)/portfolio/page.tsx"),
+
         // Drafts
         layout("./(all)/[workspaceSlug]/(projects)/drafts/layout.tsx", [
           route(":workspaceSlug/drafts", "./(all)/[workspaceSlug]/(projects)/drafts/page.tsx"),

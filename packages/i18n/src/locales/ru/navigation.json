@@ -7,6 +7,8 @@
     }
   },
   "sidebar": {
+    "portfolio": "Портфель проектов",
+    "portfolio_board": "Доска портфеля",
     "more": "Ещё",
     "hide": "Скрыть",
     "stickies": "Стикеры",

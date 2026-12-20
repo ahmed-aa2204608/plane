@@ -7,6 +7,8 @@
     }
   },
   "sidebar": {
+    "portfolio": "ポートフォリオ",
+    "portfolio_board": "ポートフォリオボード",
     "more": "その他",
     "hide": "非表示",
     "stickies": "付箋",

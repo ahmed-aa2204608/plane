@@ -15,6 +15,7 @@ from django.db.models import Q
 
 # Module imports
 from plane.db.mixins import AuditModel, ChangeTrackerMixin
+from plane.portfolio.ownership import on_lead_change
 
 from .base import BaseModel
 
@@ -66,7 +67,7 @@ def get_default_preferences():
 
 
 class Project(ChangeTrackerMixin, BaseModel):
-    TRACKED_FIELDS = ["timezone"]
+    TRACKED_FIELDS = ["timezone", "project_lead_id"]
 
     NETWORK_CHOICES = ((0, "Secret"), (2, "Public"))
     name = models.CharField(max_length=255, verbose_name="Project Name")
@@ -190,6 +191,16 @@ class Project(ChangeTrackerMixin, BaseModel):
             retimed.append(intake_issue)
         IntakeIssue.objects.bulk_update(retimed, ["snoozed_till"])
 
+    def refresh_from_db(self, using=None, fields=None, from_queryset=None):
+        # Reloading the lead also advances the baseline used for concurrent edits.
+        fields = None if fields is None else tuple(fields)
+        super().refresh_from_db(using=using, fields=fields, from_queryset=from_queryset)
+        if (fields is None or {"project_lead", "project_lead_id"}.intersection(fields)) and (
+            "project_lead_id" not in self.get_deferred_fields()
+        ):
+            self._original_values["project_lead_id"] = self.project_lead_id
+
+    @on_lead_change
     def save(self, *args, **kwargs):
         from plane.db.models import Workspace
 

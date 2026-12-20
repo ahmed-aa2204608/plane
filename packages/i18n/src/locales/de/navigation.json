@@ -7,6 +7,8 @@
     }
   },
   "sidebar": {
+    "portfolio": "Portfolio",
+    "portfolio_board": "Portfolio-Board",
     "more": "Mehr",
     "hide": "Ausblenden",
     "stickies": "Notizen",

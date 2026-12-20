@@ -279,6 +279,20 @@ export const WORKSPACE_SIDEBAR_STATIC_NAVIGATION_ITEMS_LINKS: IWorkspaceSidebarN
 
 export const WORKSPACE_SIDEBAR_STATIC_PINNED_NAVIGATION_ITEMS_LINKS: IWorkspaceSidebarNavigationItem[] = [
   WORKSPACE_SIDEBAR_STATIC_NAVIGATION_ITEMS["projects"],
+  {
+    key: "portfolio",
+    labelTranslationKey: "sidebar.portfolio",
+    href: "/portfolio/",
+    access: [EUserWorkspaceRoles.ADMIN, EUserWorkspaceRoles.MEMBER],
+    highlight: (pathname, url) => pathname.replace(/\/$/, "") === url.replace(/\/$/, ""),
+  },
+  {
+    key: "portfolio_board",
+    labelTranslationKey: "sidebar.portfolio_board",
+    href: "/portfolio/board/",
+    access: [EUserWorkspaceRoles.ADMIN, EUserWorkspaceRoles.MEMBER],
+    highlight: (pathname, url) => pathname.replace(/\/$/, "") === url.replace(/\/$/, ""),
+  },
 ];
 
 export const IS_FAVORITE_MENU_OPEN = "is_favorite_menu_open";

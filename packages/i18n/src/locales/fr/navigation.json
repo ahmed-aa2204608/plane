@@ -7,6 +7,8 @@
     }
   },
   "sidebar": {
+    "portfolio": "Portefeuille",
+    "portfolio_board": "Tableau du portefeuille",
     "more": "Plus",
     "hide": "Masquer",
     "stickies": "Stickies",

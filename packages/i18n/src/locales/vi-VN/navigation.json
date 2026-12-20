@@ -7,6 +7,8 @@
     }
   },
   "sidebar": {
+    "portfolio": "Danh mục dự án",
+    "portfolio_board": "Bảng danh mục dự án",
     "more": "Thêm",
     "hide": "Ẩn",
     "stickies": "Ghi chú nhanh",

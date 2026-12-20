@@ -7,6 +7,8 @@
     }
   },
   "sidebar": {
+    "portfolio": "Portafoglio",
+    "portfolio_board": "Bacheca del portafoglio",
     "more": "Altro",
     "hide": "Nascondi",
     "stickies": "Stickies",

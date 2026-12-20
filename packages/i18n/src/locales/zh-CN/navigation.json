@@ -7,6 +7,8 @@
     }
   },
   "sidebar": {
+    "portfolio": "项目组合",
+    "portfolio_board": "项目组合看板",
     "more": "更多",
     "hide": "隐藏",
     "stickies": "便签",

@@ -7,6 +7,8 @@
     }
   },
   "sidebar": {
+    "portfolio": "Portfolio",
+    "portfolio_board": "Nástěnka portfolia",
     "more": "Více",
     "hide": "Skrýt",
     "stickies": "Poznámky",

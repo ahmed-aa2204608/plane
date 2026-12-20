@@ -7,6 +7,8 @@
     }
   },
   "sidebar": {
+    "portfolio": "專案組合",
+    "portfolio_board": "專案組合看板",
     "more": "更多",
     "hide": "隱藏",
     "stickies": "便利貼",

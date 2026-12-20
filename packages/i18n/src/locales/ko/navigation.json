@@ -7,6 +7,8 @@
     }
   },
   "sidebar": {
+    "portfolio": "포트폴리오",
+    "portfolio_board": "포트폴리오 보드",
     "more": "더 보기",
     "hide": "숨기기",
     "stickies": "스티키",
